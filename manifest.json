@@ -1,0 +1,52 @@
+{
+  "attribution": "See ATTRIBUTION.md",
+  "layers": [
+    {
+      "changed_at": "2026-12-04T06:05:51+00:00",
+      "features": 4,
+      "id": "wildfires",
+      "licence_confirmed": true,
+      "path": "Alberta/Alberta Wildfires.kmz",
+      "sha256": "55cd4de3e721338e661645ed7efe03b44e210424c9bdca01087362458fbcb9a5",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-05T14:28:55+00:00",
+      "features": 102,
+      "id": "perimeters",
+      "licence_confirmed": true,
+      "path": "Alberta/Satellite Fire Perimeters - Alberta Region.kmz",
+      "sha256": "8bede231a02c01eb320b9e75b37d097852adbd675689c5213166fd6e2020467f",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-05T14:28:55+00:00",
+      "features": 11,
+      "id": "weather",
+      "licence_confirmed": true,
+      "path": "Alberta/Weather Alerts - Alberta Region.kmz",
+      "sha256": "eebf50bbf3eccfc016412151c38300a4f78d62971fa15dc497e3c1ce59bca32e",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-05T04:28:15+00:00",
+      "features": 49,
+      "id": "earthquakes",
+      "licence_confirmed": true,
+      "path": "Alberta/Earthquakes - Alberta Region.kmz",
+      "sha256": "da47ad5d1ac371fa18cc6a488321348b7e928de1e5c95fabb81a87e01b5c6788",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-11-08T16:14:05+00:00",
+      "features": 154,
+      "id": "hospitals",
+      "licence_confirmed": true,
+      "path": "Alberta/Health Facilities - Alberta.kmz",
+      "sha256": "f192bdd4e5410f1d2fa7b761fe7211bdae7521350af9c1e9111ad011e0f062fd",
+      "status": "ok"
+    }
+  ],
+  "name": "NorthTak Maps",
+  "region": "Alberta"
+}

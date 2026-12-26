@@ -1,0 +1,53 @@
+{
+  "attribution": "See ATTRIBUTION.md",
+  "layers": [
+    {
+      "changed_at": "2026-12-18T20:36:39+00:00",
+      "features": 4,
+      "id": "wildfires",
+      "licence_confirmed": true,
+      "path": "Alberta/Alberta Wildfires.kmz",
+      "sha256": "30bca4cde14ee548d6f1baad0fd9d11e50071b25a937d3c521bc3c9c14f1efba",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-05T14:28:55+00:00",
+      "error": "CWFIS perimeters unavailable: https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wfs: GET failed: https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=public%3Am3_polygons_current&outputFormat=application%2Fjson&srsName=EPSG%3A4326&bbox=48.0%2C-121.0%",
+      "features": 102,
+      "id": "perimeters",
+      "licence_confirmed": true,
+      "path": "Alberta/Satellite Fire Perimeters - Alberta Region.kmz",
+      "sha256": "8bede231a02c01eb320b9e75b37d097852adbd675689c5213166fd6e2020467f",
+      "status": "stale"
+    },
+    {
+      "changed_at": "2026-12-26T03:07:21+00:00",
+      "features": 2,
+      "id": "weather",
+      "licence_confirmed": true,
+      "path": "Alberta/Weather Alerts - Alberta Region.kmz",
+      "sha256": "fe2c9dc141f0e7b45475c327f7ac403d93bb18abb68570407b2f7f757c602f6b",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-26T03:07:21+00:00",
+      "features": 41,
+      "id": "earthquakes",
+      "licence_confirmed": true,
+      "path": "Alberta/Earthquakes - Alberta Region.kmz",
+      "sha256": "a333a691299b5a2eca11673db78283d5dcc06a64a4585076a043e9a99a61c083",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-11-08T16:14:05+00:00",
+      "features": 154,
+      "id": "hospitals",
+      "licence_confirmed": true,
+      "path": "Alberta/Health Facilities - Alberta.kmz",
+      "sha256": "f192bdd4e5410f1d2fa7b761fe7211bdae7521350af9c1e9111ad011e0f062fd",
+      "status": "ok"
+    }
+  ],
+  "name": "NorthTak Maps",
+  "region": "Alberta"
+}

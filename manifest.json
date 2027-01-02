@@ -1,0 +1,54 @@
+{
+  "attribution": "See ATTRIBUTION.md",
+  "layers": [
+    {
+      "changed_at": "2027-01-01T11:24:21+00:00",
+      "features": 0,
+      "id": "wildfires",
+      "licence_confirmed": true,
+      "path": "Alberta/Alberta Wildfires.kmz",
+      "sha256": "eacd1fde0f5d0d1fc88d6464d27faec5bfc57aa60f35ac6cd8f6d2fd7c041467",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-05T14:28:55+00:00",
+      "error": "CWFIS perimeters unavailable: https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wfs: GET failed: https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=public%3Am3_polygons_current&outputFormat=application%2Fjson&srsName=EPSG%3A4326&bbox=48.0%2C-121.0%",
+      "features": 102,
+      "id": "perimeters",
+      "licence_confirmed": true,
+      "path": "Alberta/Satellite Fire Perimeters - Alberta Region.kmz",
+      "sha256": "8bede231a02c01eb320b9e75b37d097852adbd675689c5213166fd6e2020467f",
+      "status": "stale"
+    },
+    {
+      "changed_at": "2027-01-02T07:54:36+00:00",
+      "features": 99,
+      "id": "weather",
+      "licence_confirmed": true,
+      "path": "Alberta/Weather Alerts - Alberta Region.kmz",
+      "sha256": "402a3e70bb6680afd3c43686f45551cd0efa2ddc474c66c4fca78d81befa6e70",
+      "status": "ok"
+    },
+    {
+      "changed_at": "2026-12-28T01:20:10+00:00",
+      "error": "GET failed: https://www.earthquakescanada.nrcan.gc.ca/fdsnws/event/1/query?format=text&starttime=2026-12-03&minlatitude=48.0&maxlatitude=61.0&minlongitude=-121.0&maxlongitude=-109.0: HTTP Error 500: Internal Server Error",
+      "features": 40,
+      "id": "earthquakes",
+      "licence_confirmed": true,
+      "path": "Alberta/Earthquakes - Alberta Region.kmz",
+      "sha256": "d4f59dd2857f7fc247a38024b49ca6ed986fb8212f52390679e6abd842931c3f",
+      "status": "stale"
+    },
+    {
+      "changed_at": "2026-11-08T16:14:05+00:00",
+      "features": 154,
+      "id": "hospitals",
+      "licence_confirmed": true,
+      "path": "Alberta/Health Facilities - Alberta.kmz",
+      "sha256": "f192bdd4e5410f1d2fa7b761fe7211bdae7521350af9c1e9111ad011e0f062fd",
+      "status": "ok"
+    }
+  ],
+  "name": "NorthTak Maps",
+  "region": "Alberta"
+}
